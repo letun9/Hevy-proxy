@@ -1,0 +1,5 @@
+{
+  "name": "hevy-proxy",
+  "version": "1.0.0",
+  "description": "Proxy server for Hevy API - bypasses CORS for iOS/browser access"
+}
